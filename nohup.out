@@ -1,0 +1,15 @@
+/mnt/users/daijun_chen/gits/github/GoodAction/good_action/GPBO.py:45: RuntimeWarning: invalid value encountered in divide
+  self.Y_S=(self.Y-np.mean(self.Y))/np.std(self.Y)
+/mnt/users/daijun_chen/gits/github/GoodAction/good_action/GPBO.py:46: RuntimeWarning: divide by zero encountered in double_scalars
+  self.epsilon_s=(self.epsilon-np.mean(self.Y))/np.std(self.Y)
+Traceback (most recent call last):
+  File "/mnt/users/daijun_chen/gits/github/GoodAction/./main_compare_raisebo.py", line 104, in <module>
+    x_val_ori, y_obs = Bo_test.sample_new_value()
+  File "/mnt/users/daijun_chen/gits/github/GoodAction/good_action/GPBO.py", line 72, in sample_new_value
+    x_val = objects.method_val()
+  File "/mnt/users/daijun_chen/gits/github/GoodAction/good_action/BO_methods.py", line 57, in method_val
+    x_init, acq_max = self.acq_maximize(self.gpucb_acq)
+  File "/mnt/users/daijun_chen/gits/github/GoodAction/good_action/BO_methods.py", line 220, in acq_maximize
+    x_max = x_tries[np.random.choice(np.where(ys == ys.max())[0])]
+  File "mtrand.pyx", line 915, in numpy.random.mtrand.RandomState.choice
+ValueError: 'a' cannot be empty unless no samples are taken
